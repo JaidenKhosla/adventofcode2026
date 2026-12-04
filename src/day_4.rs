@@ -8,6 +8,8 @@ pub fn day_4()
 
     let _ = file.read_to_string(&mut text);
 
+    let mut sum = 0;
+
     for line in text.split("\n")
     {
         let max_instructions = line.len();
@@ -24,8 +26,8 @@ pub fn day_4()
             {
                 let c = &chars[char_idx]; 
 
-                if buffer[char_idx%size] == ' ' { buffer[char_idx%size] = *c; } 
-                else if *c == '?' { continue; }
+                if *c == '?' { continue; }
+                else if buffer[char_idx%size] == ' ' { buffer[char_idx%size] = *c; } 
                 else if buffer[char_idx%size] != *c
                 {
                     is_valid = false;
@@ -33,13 +35,19 @@ pub fn day_4()
                 }
             }
 
+            // println!("{} -> {:?}", line, buffer);
+
             if is_valid
             {
                 cheapest = cheapest.min(size);
+                break;
             }
             
         }
 
-        println!("{cheapest}");
+        // println!("{cheapest}");
+        sum += cheapest;
     }
+
+    println!("Part One: {sum}");
 }
