@@ -1,4 +1,5 @@
-use std::{fs::File, io::Read};
+use std::{cmp::Ordering, collections::HashSet, fs::File, io::Read, hash::Hash};
+
 
 pub fn day_3()
 {
@@ -7,58 +8,84 @@ pub fn day_3()
     let mut text = String::new();
 
     let _ = file.read_to_string(&mut text);
- 
 
-    let grid = text.split("\n").collect::<Vec<&str>>();
+    let mut vertices = Vec::<(usize,  usize)>::new();
+    let mut map: Vec<(Vec<bool>, Vec<usize>)> = Vec::new();
 
-    let mut flags: Vec<Vec<usize>> = Vec::new();
-    let mut is_square: Vec<Vec<bool>> = Vec::new();
-
-
-    for r in 0..grid.len()
+    for line in text.split("\n")
     {
-        flags.push(Vec::new());
-        is_square.push(Vec::new());
+        let r_i = map.len();
+        map.push((Vec::new(), Vec::new()));
 
-        let chars = grid[r].chars().collect::<Vec<char>>();
+        let mut c_i = 0;
 
-        for c in 0..chars.len()
+        for c in line.chars()
         {
-            if chars[c] == '#'
+            map[r_i].0.push(c == '#');
+            if c == '#'
             {
-                flags[r].push(c);
+                map[r_i].1.push(c_i);
+                vertices.push((r_i, c_i));
             }
 
-            is_square[r].push(chars[c] == '#');
+            c_i+=1;
         }
     }
 
+    let mut all_squares = HashSet::<(String, usize, usize, String)>::new();
+    let mut straight_squares = HashSet::<(String, usize, usize, String)>::new();
+    let vertice_size = vertices.len();
 
-    let mut squares = 0u32;
-
-    for r in 0..flags.len()
+    for i_0 in 0..vertice_size
     {
-        for c_0 in 0..flags[r].len()
+        for i_1 in i_0+1..vertice_size
         {
-            for c_1 in c_0+1..flags[r].len()
+            let vertice_a = &vertices[i_0];
+            let vertice_b = &vertices[i_1];
+
+            let dx = vertice_a.1 as i32 - vertice_b.1 as i32;
+            let dy = vertice_a.0 as i32 - vertice_b.0 as i32;
+
+            let potential_vertice_0 = (vertice_a.0 as i32 + dx, vertice_a.1 as i32 -dy);
+            let potential_vertice_1 = (vertice_b.0 as i32 + dx, vertice_b.1 as i32 -dy);
+
+            let is_valid = |x: (i32, i32)| x.0 >= 0 && (x.0 as usize) < map.len() && x.1 >= 0 && (x.1 as usize) < map[x.0 as usize].0.len(); 
+
+            if !is_valid(potential_vertice_0) || !is_valid(potential_vertice_1)
             {
-                let dx = c_1 - c_0;
-
-                let r_1 = r + dx;
-
-                if r_1 >= flags.len()
-                {
-                    break;
-                }
-
-                if(is_square[r_1][c_0] && is_square[r_1][c_1])
-                {
-                    squares += 1;
-                }
-
+                continue;
             }
+
+            let potential_vertice_0 = ( potential_vertice_0.0 as usize, potential_vertice_0.1 as usize);
+            let potential_vertice_1 = ( potential_vertice_1.0 as usize, potential_vertice_1.1 as usize);
+
+            if map[potential_vertice_0.0].0[potential_vertice_0.1] && map[potential_vertice_1.0].0[potential_vertice_1.1]
+            {
+                let length = ((dx*dx+dy*dy) as f32).sqrt().to_string();
+                let (c_y, c_x) = ((vertice_a.0+vertice_b.0+potential_vertice_0.0+potential_vertice_1.0) / 4, (vertice_a.1+vertice_b.1+potential_vertice_0.1+potential_vertice_1.1) / 4);
+                
+                let slope = |point: (usize, usize)| (c_y as f32 - point.0 as f32)/(c_x as f32 - point.1 as f32);
+
+                let mut smallest = f32::MAX;
+
+                for s in [potential_vertice_0, potential_vertice_1, *vertice_a, *vertice_b].map(|point| slope(point))
+                {
+                    smallest = smallest.min(s);
+                }
+
+
+                all_squares.insert((length.clone(), c_x.clone(), c_y.clone(), smallest.to_string()));
+
+                if dx == 0 || dy == 0
+                {
+                    straight_squares.insert((length, c_x, c_y, smallest.to_string()));
+                }
+                
+            }
+
         }
     }
+    println!("Part One: {}", straight_squares.len());
+    println!("Part Two: {}", all_squares.len());
 
-    println!("{squares}")
 }
