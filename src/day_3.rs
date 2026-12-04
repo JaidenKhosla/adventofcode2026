@@ -32,42 +32,8 @@ pub fn day_3()
         }
     }
 
-    let mut squares = 0u32;
-
-    let rows = map.len();
-
-    for row_i in 0..rows
-    {
-        let row = &map[row_i]; 
-        let row_size = row.1.len();
-
-        for i_0 in 0..row_size
-        {
-            for i_1 in i_0+1..row_size
-            {
-                let c_0 = row.1[i_0];
-                let c_1 = row.1[i_1];
-
-                let dx = c_1 - c_0;
-
-                if row_i+dx >= rows
-                {
-                    break;
-                }
-
-                let r_0 = row_i + dx;
-
-
-                if map[r_0].0[c_0] && map[r_0].0[c_1]
-                {
-                    squares+=1;
-                }
-
-            }
-        }
-    }
-
     let mut all_squares = HashSet::<(String, usize, usize, String)>::new();
+    let mut straight_squares = HashSet::<(String, usize, usize, String)>::new();
     let vertice_size = vertices.len();
 
     for i_0 in 0..vertice_size
@@ -107,11 +73,19 @@ pub fn day_3()
                     smallest = smallest.min(s);
                 }
 
-                all_squares.insert((length, c_x, c_y, smallest.to_string()));
+
+                all_squares.insert((length.clone(), c_x.clone(), c_y.clone(), smallest.to_string()));
+
+                if dx == 0 || dy == 0
+                {
+                    straight_squares.insert((length, c_x, c_y, smallest.to_string()));
+                }
+                
             }
 
         }
     }
-    println!("Part One: {squares}");
+    println!("Part One: {}", straight_squares.len());
     println!("Part Two: {}", all_squares.len());
+
 }
