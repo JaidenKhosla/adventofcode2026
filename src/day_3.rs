@@ -1,6 +1,7 @@
 use std::{cmp::Ordering, collections::HashSet, fs::File, io::Read, hash::Hash};
 
 
+
 pub fn day_3()
 {
     let mut file = File::open("./inputs/day_3.txt").unwrap();
