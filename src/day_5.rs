@@ -13,36 +13,53 @@ pub fn day_5()
 
     let instructions = instructions.split(" ").map(|a| String::from(a)).collect::<Vec<String>>();
 
-    let mut permutations = Vec::<u32>::new();
+    let mut permutations = HashSet::<u32>::new();
 
-    for instruction in &instructions { permutations.push(evaluate_instruction(&instruction, 0)); }
+    for instruction in &instructions { permutations.insert(evaluate_instruction(&instruction, 0)); }
 
-    for _ in 1..MAX_INSTRUCTIONS
+    let mut set = HashSet::<u32>::new();
+    let mut set2 = HashSet::<u32>::new();
+
+
+    for iter in 1..
     {
         let initial_size = permutations.len();
+
+        let current_perms = permutations.iter().map(|a| *a).collect::<Vec<u32>>();
 
         for instruction in &instructions
         {
             for i in 0..initial_size
-            {
-                permutations.push(evaluate_instruction(&instruction, permutations[i]));
+            {   
+                let eval = evaluate_instruction(&instruction, current_perms[i]);
+
+                if iter < MAX_INSTRUCTIONS 
+                { 
+                    set.insert(eval);
+                    permutations.insert(eval);
+                }
+                
+                if eval.to_string().len() <= 4 {
+                    set2.insert(eval);
+                    permutations.insert(eval);
+                }
             }
-        }
-    }
 
-    let mut set = HashSet::<u32>::new();
-    let mut sum = 0;
-    for perm in permutations { 
-        if !set.contains(&perm)
+
+        }
+        
+        if permutations.len() == initial_size
         {
-            sum += perm;
+            break;
         }
-
-        set.insert(perm); 
+        
     }
 
-    println!("{sum}");
+    let p1 = set.iter().fold(0, |a,b| a+b);
+    let p2 = set2.iter().fold(0, |a, b| a+b);
 
+    println!("Part One: {p1}");
+    println!("Part Two: {p2}");
 }
 
 fn evaluate_instruction(instruction: &str, mut initial_value: u32) -> u32
