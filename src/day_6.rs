@@ -37,9 +37,9 @@ pub fn day_6()
 
     let mut known_positions = HashMap::new();
 
-    known_positions.insert(1, (11, 20));
-    known_positions.insert(2, (10, 22));
-    known_positions.insert(3, (12, 22));
+    known_positions.insert(1, (47, 30));
+    known_positions.insert(2, (29, 59));
+    known_positions.insert(3, (56, 35));
 
     let vertices = adj_map.keys().map(|x| *x).collect::<HashSet<u32>>();
     
@@ -121,6 +121,8 @@ pub fn solve(adj_map: &mut HashMap<u32, HashSet<u32>>, available_vertices: &Hash
 
     let center_node = *center_map.keys().nth(0).unwrap();
 
+    println!("Center: {center_node}");
+
 
     let mut corner_2 = corners[1];
     let mut corner_distance = *map_0.get(&corner_2).unwrap();
@@ -139,8 +141,8 @@ pub fn solve(adj_map: &mut HashMap<u32, HashSet<u32>>, available_vertices: &Hash
 
     let map_1 = bfs(adj_map, corner_2);
 
-    println!("MAP 0: {:?}", map_0);
-    println!("MAP 1: {:?}", map_1);
+    // println!("MAP 0: {:?}", map_0);
+    // println!("MAP 1: {:?}", map_1);
 
     let mut row_sums: BTreeMap<u32, HashSet<u32>> = BTreeMap::new();
 
@@ -163,7 +165,7 @@ pub fn solve(adj_map: &mut HashMap<u32, HashSet<u32>>, available_vertices: &Hash
         let _ = row_sums.get_mut(&row_sum).unwrap().insert(vertice);
     }
 
-    println!("pos: {:?}", row_sums);
+    // println!("pos: {:?}", row_sums);
 
     let mut positions : HashMap<u32, (u32, u32)> = HashMap::new();
 
@@ -187,7 +189,7 @@ pub fn solve(adj_map: &mut HashMap<u32, HashSet<u32>>, available_vertices: &Hash
 
     let size = known_positions.len() as u32;
 
-    println!("Unrotated position: {:?}", positions);
+    // println!("Unrotated position: {:?}", positions);
 
     let position_keys = positions.keys().map(|a| *a).collect::<Vec<u32>>();
 
@@ -207,7 +209,7 @@ pub fn solve(adj_map: &mut HashMap<u32, HashSet<u32>>, available_vertices: &Hash
             {   
                 for key in &position_keys
                 {
-                    let position = *positions.get(&key).unwrap();
+                    let position: (u32, u32) = *positions.get(&key).unwrap();
                     positions.insert(*key, (center_position.0 + center_position.1 - position.1, position.0 + center_position.1 - center_position.0));
 
 
