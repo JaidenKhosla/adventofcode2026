@@ -1,0 +1,4 @@
+EQS: {"H": [(FROM("G", (0, 0)), ["G"])], "SHOVEL": [(BETWEEN("F", "C"), ["F", "C"])], "E": [(AT((10379, 13888)), []), (InverseBetween("D", "B"), ["D", "B"])], "D": [(FROM("C", (91, -60)), ["C"]), (BETWEEN("E", "B"), ["E", "B"])], "F": [(InverseBetween("SHOVEL", "C"), ["SHOVEL", "C"]), (AT((9960, 13817)), [])], "C": [(FROM("D", (-91, 60)), ["D"]), (InverseBetween("SHOVEL", "F"), ["SHOVEL", "F"])], "B": [(FROM("A", (17, -161)), ["A"]), (InverseBetween("D", "E"), ["D", "E"])], "G": [(FROM("H", (0, 0)), ["H"])], "A": [(AT((10606, 13707)), []), (FROM("B", (-17, 161)), ["B"])]}
+Queue: ["H", "SHOVEL", "D", "F", "C", "G"]
+Resolved: {"B": (10623, 13546), "E": (10379, 13888), "A": (10606, 13707)}
+Resolved Size: 3 Queue Size: 6
