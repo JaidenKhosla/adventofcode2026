@@ -6,9 +6,10 @@ mod day_4;
 mod day_5;
 mod day_6;
 mod day_7;
+mod day_8;
 
-use crate::{day_7::day_7};
+use crate::{day_8::day_8};
 
 fn main() {
-    day_7();
+    day_8();
 }
