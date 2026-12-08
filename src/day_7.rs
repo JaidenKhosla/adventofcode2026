@@ -94,8 +94,6 @@ pub fn day_7()
 
     let mut queue: LinkedList<String> = LinkedList::new();
 
-    let mut spares_populated = false;
-
     for key in eqs.keys()
     {
         queue.push_back(key.clone());
@@ -104,59 +102,34 @@ pub fn day_7()
     while !queue.is_empty()
     {
         let queue_size = queue.len();
-
         for _ in 0..queue_size
         {
+
             let el = queue.pop_front().unwrap();
-
-            if resolved.contains_key(&el)
-            {
-                continue;
-            }
     
-            let collection = eqs.get(&el.clone()).unwrap();
-            
-            // drop(equations);
-            // println!("{el} -> {:?}", dependencies);
-
-            for eq in collection
-            {
-
-                let ( action, dependencies ) = eq;
-
-                let mut dependencies_resolved = true;
-        
-                for dependency in dependencies
-                {
-                    if !resolved.contains_key(dependency)
-                    {
-                        dependencies_resolved = false;
-                        break;
-                    }
-                }
-                
-                if !dependencies_resolved
-                {
-                    break;
-                }
-                
-                // println!("Evaluating: {el}");
-        
+            let equations = eqs.get(&el).unwrap();
+    
+            for (action , dependencies) in equations
+            {   
+                let dependencies_resolved = dependencies.iter().all(|x| resolved.contains_key(x));
+    
+                if !dependencies_resolved { continue; }
+    
                 let res = match action
                 {
                     Action::AT(coords) => {
                         // println!("{el} -> {:?}", coords);
-                       *coords
+                        *coords
                     },
                     Action::FROM(from, res) => {
                         let root_pos = *resolved.get(from).unwrap();
-        
+    
                         (root_pos.0 + res.0, root_pos.1 + res.1)
                     },
                     Action::BETWEEN(a, b) => {
                         let a_pos = *resolved.get(a).unwrap();
                         let b_pos = *resolved.get(b).unwrap();
-        
+    
                         ((a_pos.0+b_pos.0)/2, (a_pos.1+b_pos.1)/2)
                     },
     
@@ -168,21 +141,20 @@ pub fn day_7()
                         (2*root_pos.0 - additional_pos.0, 2*root_pos.1 - additional_pos.1)
                     }
                 };
-        
+    
                 resolved.insert(el.clone(), res);
                 break;
             }
-
+    
             if !resolved.contains_key(&el)
             {
                 queue.push_back(el);
             }
         }
 
-
         if queue.len() == queue_size
         {
-           break;
+            break;
         }
     }
 
