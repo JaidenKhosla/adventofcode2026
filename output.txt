@@ -1,56 +1,1988 @@
-["kpscdgjf", "1449", "16"]
-Step 1: kpscdgjfk
-Step 2: kpscdgjfksp
-Step 3: kpscdgjfkspdcs
-Step 4: kpscdgjfkspdcsjgdc
-Step 5: kpscdgjfkspdcsjgdckfjgd
-Step 6: kpscdgjfkspdcsjgdckfjgdpskfjg
-Step 7: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfj
-Step 8: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskf
-Step 9: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpsk
-Step 10: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdps
-Step 11: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdp
-Step 12: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscd
-Step 13: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjsc
-Step 14: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjs
-Step 15: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgj
-Step 16: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdg
-Step 17: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcd
-Step 18: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkc
-Step 19: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfk
-Step 20: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjf
-Step 21: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgj
-Step 22: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdg
-Step 23: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspd
-Step 24: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfksp
-Step 25: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfks
-Step 26: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfk
-Step 27: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjf
-Step 28: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgj
-Step 29: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcg
-Step 30: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdc
-Step 31: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspd
-Step 32: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfksp
-Step 33: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfks
-Step 34: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfk
-Step 35: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjf
-Step 36: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjj
-Step 37: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsj
-Step 38: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcs
-Step 39: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdc
-Step 40: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspd
-Step 41: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspddckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfksp
-Step 42: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspddckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfks
-Step 43: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspddckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkscsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfk
-Step 44: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspddckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkscsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfksdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdf
-Step 45: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspddckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkscsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfksdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgd
-Step 46: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspddckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkscsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfksdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjg
-Step 47: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspddckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkscsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfksdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgkfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsj
-Step 48: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspddckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkscsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfksdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgkfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcs
-Step 49: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspddckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkscsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfksdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgkfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdc
-Step 50: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspddckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkscsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfksdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgkfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdccsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspd
-Step 51: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspddckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkscsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfksdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgkfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdccsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdkfcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckksp
-Step 52: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspddckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkscsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfksdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgkfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdccsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdkfcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckksppskfcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckks
-Step 53: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspddckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkscsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfksdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgkfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdccsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdkfcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckksppskfcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckksgdpskfcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckk
-Step 54: kpscdgjfkspdcsjgdckfjgdpskfjgcdpskfjjscdpskfdgjscdpskkcdgjscdpsjfkcdgjscdpdgjfkcdgjscdspdgjfkcdgjscfkspdgjfkcdgjsgjfkspdgjfkcdgjdcgjfkspdgjfkcdgspdcgjfkspdgjfkcdfkspdcgjfkspdgjfkcjjfkspdcgjfkspdgjfkcsjjfkspdcgjfkspdgjfpdcsjjfkspdcgjfkspdgjkspdcsjjfkspdcgjfkspdgdfkspdcsjjfkspdcgjfkspdjgdfkspdcsjjfkspdcgjfkspcsjgdfkspdcsjjfkspdcgjfkspdcsjgdfkspdcsjjfkspdcgjfkkspdcsjgdfkspdcsjjfkspdcgjfckkspdcsjgdfkspdcsjjfkspdcgjgdckkspdcsjgdfkspdcsjjfkspdcgsjgdckkspdcsjgdfkspdcsjjfkspdcdcsjgdckkspdcsjgdfkspdcsjjfkspdspdcsjgdckkspdcsjgdfkspdcsjjfkspfjspdcsjgdckkspdcsjgdfkspdcsjjfksckfjspdcsjgdckkspdcsjgdfkspdcsjjfkgdckfjspdcsjgdckkspdcsjgdfkspdcsjjfsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjjdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdcsjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspddckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkspjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfkscsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfksdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdfdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgkfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdccsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkspdkfcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckksppskfcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckksgdpskfcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdckkfjgdpskfcsjgdckfjgdpsdcsjgdckfjgdpdcsjgdckfjspdcsjgdck
-sjgdckfjgdpsdcsj
+Calculating cost for A!
+Robots: [(1, 1), (1, 7), (1, 13)]
+STEPS: 0
+###################
+#@#...#@....#@....#
+#.#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
+STEPS: 1
+###################
+#@#...#@....#@....#
+#@#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
+STEPS: 2
+###################
+#@#...#@....#@....#
+#@#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
+STEPS: 2
+###################
+#@#...#@....#@....#
+#@#.#.#.###.#.#####
+#@..#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
+STEPS: 3
+###################
+#@#...#@....#@....#
+#@#.#.#.###.#.#####
+#@@.#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
+STEPS: 3
+###################
+#@#...#@....#@....#
+#@#.#.#.###.#.#####
+#@@.#.#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
+STEPS: 4
+###################
+#@#...#@....#@....#
+#@#.#.#.###.#.#####
+#@@@#.#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
+STEPS: 4
+###################
+#@#...#@....#@....#
+#@#.#.#.###.#.#####
+#@@@#.#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@...S#...#S#...#S#
+###################
+STEPS: 5
+###################
+#@#...#@....#@....#
+#@#@#.#.###.#.#####
+#@@@#.#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@...S#...#S#...#S#
+###################
+STEPS: 5
+###################
+#@#...#@....#@....#
+#@#@#.#.###.#.#####
+#@@@#.#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@..S#...#S#...#S#
+###################
+STEPS: 6
+###################
+#@#@..#@....#@....#
+#@#@#.#.###.#.#####
+#@@@#.#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@..S#...#S#...#S#
+###################
+STEPS: 6
+###################
+#@#@..#@....#@....#
+#@#@#.#.###.#.#####
+#@@@#.#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@@.S#...#S#...#S#
+###################
+STEPS: 7
+###################
+#@#@@.#@....#@....#
+#@#@#.#.###.#.#####
+#@@@#.#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@@.S#...#S#...#S#
+###################
+STEPS: 7
+###################
+#@#@@.#@....#@....#
+#@#@#.#.###.#.#####
+#@@@#.#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@@@S#...#S#...#S#
+###################
+STEPS: 8
+###################
+#@#@@@#@....#@....#
+#@#@#.#.###.#.#####
+#@@@#.#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@@@S#...#S#...#S#
+###################
+STEPS: 8
+###################
+#@#@@@#@....#@....#
+#@#@#.#.###.#.#####
+#@@@#.#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@@@@#...#S#...#S#
+###################
+STEPS: 9
+###################
+#@#@@@#@....#@....#
+#@#@#@#.###.#.#####
+#@@@#.#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@@@@#...#S#...#S#
+###################
+STEPS: 10
+###################
+#@#@@@#@....#@....#
+#@#@#@#.###.#.#####
+#@@@#@#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@@@@#...#S#...#S#
+###################
+STARTING NEW BOT
+STEPS: 0
+###################
+#@#@@@#@....#@....#
+#@#@#@#.###.#.#####
+#@@@#@#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@@@@#...#S#...#S#
+###################
+STEPS: 1
+###################
+#@#@@@#@@...#@....#
+#@#@#@#.###.#.#####
+#@@@#@#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@@@@#...#S#...#S#
+###################
+STEPS: 1
+###################
+#@#@@@#@@...#@....#
+#@#@#@#@###.#.#####
+#@@@#@#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@@@@#...#S#...#S#
+###################
+STEPS: 2
+###################
+#@#@@@#@@...#@....#
+#@#@#@#@###.#.#####
+#@@@#@#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@@@@#...#S#...#S#
+###################
+STEPS: 2
+###################
+#@#@@@#@@@..#@....#
+#@#@#@#@###.#.#####
+#@@@#@#.#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@@@@#...#S#...#S#
+###################
+STEPS: 2
+###################
+#@#@@@#@@@..#@....#
+#@#@#@#@###.#.#####
+#@@@#@#@#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@@@@#...#S#...#S#
+###################
+STEPS: 3
+###################
+#@#@@@#@@@@.#@....#
+#@#@#@#@###.#.#####
+#@@@#@#@#.#.#.#...#
+#@#####.#.#.#.#.#.#
+#@@@@@#...#S#...#S#
+###################
+STEPS: 3
+###################
+#@#@@@#@@@@.#@....#
+#@#@#@#@###.#.#####
+#@@@#@#@#.#.#.#...#
+#@#####@#.#.#.#.#.#
+#@@@@@#...#S#...#S#
+###################
+STEPS: 4
+###################
+#@#@@@#@@@@@#@....#
+#@#@#@#@###.#.#####
+#@@@#@#@#.#.#.#...#
+#@#####@#.#.#.#.#.#
+#@@@@@#...#S#...#S#
+###################
+STEPS: 4
+###################
+#@#@@@#@@@@@#@....#
+#@#@#@#@###.#.#####
+#@@@#@#@#.#.#.#...#
+#@#####@#.#.#.#.#.#
+#@@@@@#@..#S#...#S#
+###################
+STEPS: 5
+###################
+#@#@@@#@@@@@#@....#
+#@#@#@#@###@#.#####
+#@@@#@#@#.#.#.#...#
+#@#####@#.#.#.#.#.#
+#@@@@@#@..#S#...#S#
+###################
+STEPS: 5
+###################
+#@#@@@#@@@@@#@....#
+#@#@#@#@###@#.#####
+#@@@#@#@#.#.#.#...#
+#@#####@#.#.#.#.#.#
+#@@@@@#@@.#S#...#S#
+###################
+STEPS: 6
+###################
+#@#@@@#@@@@@#@....#
+#@#@#@#@###@#.#####
+#@@@#@#@#.#@#.#...#
+#@#####@#.#.#.#.#.#
+#@@@@@#@@.#S#...#S#
+###################
+STEPS: 6
+###################
+#@#@@@#@@@@@#@....#
+#@#@#@#@###@#.#####
+#@@@#@#@#.#@#.#...#
+#@#####@#.#.#.#.#.#
+#@@@@@#@@@#S#...#S#
+###################
+STEPS: 7
+###################
+#@#@@@#@@@@@#@....#
+#@#@#@#@###@#.#####
+#@@@#@#@#.#@#.#...#
+#@#####@#.#@#.#.#.#
+#@@@@@#@@@#S#...#S#
+###################
+STEPS: 7
+###################
+#@#@@@#@@@@@#@....#
+#@#@#@#@###@#.#####
+#@@@#@#@#.#@#.#...#
+#@#####@#@#@#.#.#.#
+#@@@@@#@@@#S#...#S#
+###################
+STEPS: 8
+###################
+#@#@@@#@@@@@#@....#
+#@#@#@#@###@#.#####
+#@@@#@#@#.#@#.#...#
+#@#####@#@#@#.#.#.#
+#@@@@@#@@@#@#...#S#
+###################
+STEPS: 8
+###################
+#@#@@@#@@@@@#@....#
+#@#@#@#@###@#.#####
+#@@@#@#@#@#@#.#...#
+#@#####@#@#@#.#.#.#
+#@@@@@#@@@#@#...#S#
+###################
+STARTING NEW BOT
+STEPS: 0
+###################
+#@#@@@#@@@@@#@....#
+#@#@#@#@###@#.#####
+#@@@#@#@#@#@#.#...#
+#@#####@#@#@#.#.#.#
+#@@@@@#@@@#@#...#S#
+###################
+STEPS: 1
+###################
+#@#@@@#@@@@@#@@...#
+#@#@#@#@###@#.#####
+#@@@#@#@#@#@#.#...#
+#@#####@#@#@#.#.#.#
+#@@@@@#@@@#@#...#S#
+###################
+STEPS: 1
+###################
+#@#@@@#@@@@@#@@...#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#.#...#
+#@#####@#@#@#.#.#.#
+#@@@@@#@@@#@#...#S#
+###################
+STEPS: 2
+###################
+#@#@@@#@@@@@#@@...#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#.#...#
+#@#####@#@#@#.#.#.#
+#@@@@@#@@@#@#...#S#
+###################
+STEPS: 2
+###################
+#@#@@@#@@@@@#@@@..#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#.#...#
+#@#####@#@#@#.#.#.#
+#@@@@@#@@@#@#...#S#
+###################
+STEPS: 2
+###################
+#@#@@@#@@@@@#@@@..#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#@#...#
+#@#####@#@#@#.#.#.#
+#@@@@@#@@@#@#...#S#
+###################
+STEPS: 3
+###################
+#@#@@@#@@@@@#@@@@.#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#@#...#
+#@#####@#@#@#.#.#.#
+#@@@@@#@@@#@#...#S#
+###################
+STEPS: 3
+###################
+#@#@@@#@@@@@#@@@@.#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#@#...#
+#@#####@#@#@#@#.#.#
+#@@@@@#@@@#@#...#S#
+###################
+STEPS: 4
+###################
+#@#@@@#@@@@@#@@@@@#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#@#...#
+#@#####@#@#@#@#.#.#
+#@@@@@#@@@#@#...#S#
+###################
+STEPS: 4
+###################
+#@#@@@#@@@@@#@@@@@#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#@#...#
+#@#####@#@#@#@#.#.#
+#@@@@@#@@@#@#@..#S#
+###################
+STEPS: 5
+###################
+#@#@@@#@@@@@#@@@@@#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#@#...#
+#@#####@#@#@#@#.#.#
+#@@@@@#@@@#@#@@.#S#
+###################
+STEPS: 6
+###################
+#@#@@@#@@@@@#@@@@@#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#@#...#
+#@#####@#@#@#@#.#.#
+#@@@@@#@@@#@#@@@#S#
+###################
+STEPS: 7
+###################
+#@#@@@#@@@@@#@@@@@#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#@#...#
+#@#####@#@#@#@#@#.#
+#@@@@@#@@@#@#@@@#S#
+###################
+STEPS: 8
+###################
+#@#@@@#@@@@@#@@@@@#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#@#@..#
+#@#####@#@#@#@#@#.#
+#@@@@@#@@@#@#@@@#S#
+###################
+STEPS: 9
+###################
+#@#@@@#@@@@@#@@@@@#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#@#@@.#
+#@#####@#@#@#@#@#.#
+#@@@@@#@@@#@#@@@#S#
+###################
+STEPS: 10
+###################
+#@#@@@#@@@@@#@@@@@#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#@#@@@#
+#@#####@#@#@#@#@#.#
+#@@@@@#@@@#@#@@@#S#
+###################
+STEPS: 11
+###################
+#@#@@@#@@@@@#@@@@@#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#@#@@@#
+#@#####@#@#@#@#@#@#
+#@@@@@#@@@#@#@@@#S#
+###################
+STEPS: 12
+###################
+#@#@@@#@@@@@#@@@@@#
+#@#@#@#@###@#@#####
+#@@@#@#@#@#@#@#@@@#
+#@#####@#@#@#@#@#@#
+#@@@@@#@@@#@#@@@#@#
+###################
+STARTING NEW BOT
+
+Calculating cost for A!
+Robots: [(1, 1), (1, 7), (1, 13), (1, 19)]
+STEPS: 0
+#########################
+#@..#.#@....#@..#.#@....#
+#.###.#.#####.#.#.#####.#
+#.....#.#...#.#.#.#.#...#
+#####.#.#.###.###.#.#.###
+#....S#....S#....S#....S#
+#########################
+STEPS: 1
+#########################
+#@@.#.#@....#@..#.#@....#
+#.###.#.#####.#.#.#####.#
+#.....#.#...#.#.#.#.#...#
+#####.#.#.###.###.#.#.###
+#....S#....S#....S#....S#
+#########################
+STEPS: 1
+#########################
+#@@.#.#@....#@..#.#@....#
+#@###.#.#####.#.#.#####.#
+#.....#.#...#.#.#.#.#...#
+#####.#.#.###.###.#.#.###
+#....S#....S#....S#....S#
+#########################
+STEPS: 2
+#########################
+#@@.#.#@....#@..#.#@....#
+#@###.#.#####.#.#.#####.#
+#.....#.#...#.#.#.#.#...#
+#####.#.#.###.###.#.#.###
+#....S#....S#....S#....S#
+#########################
+STEPS: 2
+#########################
+#@@@#.#@....#@..#.#@....#
+#@###.#.#####.#.#.#####.#
+#.....#.#...#.#.#.#.#...#
+#####.#.#.###.###.#.#.###
+#....S#....S#....S#....S#
+#########################
+STEPS: 2
+#########################
+#@@@#.#@....#@..#.#@....#
+#@###.#.#####.#.#.#####.#
+#@....#.#...#.#.#.#.#...#
+#####.#.#.###.###.#.#.###
+#....S#....S#....S#....S#
+#########################
+STEPS: 3
+#########################
+#@@@#.#@....#@..#.#@....#
+#@###.#.#####.#.#.#####.#
+#@@...#.#...#.#.#.#.#...#
+#####.#.#.###.###.#.#.###
+#....S#....S#....S#....S#
+#########################
+STEPS: 4
+#########################
+#@@@#.#@....#@..#.#@....#
+#@###.#.#####.#.#.#####.#
+#@@@..#.#...#.#.#.#.#...#
+#####.#.#.###.###.#.#.###
+#....S#....S#....S#....S#
+#########################
+STEPS: 5
+#########################
+#@@@#.#@....#@..#.#@....#
+#@###.#.#####.#.#.#####.#
+#@@@@.#.#...#.#.#.#.#...#
+#####.#.#.###.###.#.#.###
+#....S#....S#....S#....S#
+#########################
+STEPS: 6
+#########################
+#@@@#.#@....#@..#.#@....#
+#@###.#.#####.#.#.#####.#
+#@@@@@#.#...#.#.#.#.#...#
+#####.#.#.###.###.#.#.###
+#....S#....S#....S#....S#
+#########################
+STEPS: 7
+#########################
+#@@@#.#@....#@..#.#@....#
+#@###@#.#####.#.#.#####.#
+#@@@@@#.#...#.#.#.#.#...#
+#####.#.#.###.###.#.#.###
+#....S#....S#....S#....S#
+#########################
+STEPS: 7
+#########################
+#@@@#.#@....#@..#.#@....#
+#@###@#.#####.#.#.#####.#
+#@@@@@#.#...#.#.#.#.#...#
+#####@#.#.###.###.#.#.###
+#....S#....S#....S#....S#
+#########################
+STEPS: 8
+#########################
+#@@@#@#@....#@..#.#@....#
+#@###@#.#####.#.#.#####.#
+#@@@@@#.#...#.#.#.#.#...#
+#####@#.#.###.###.#.#.###
+#....S#....S#....S#....S#
+#########################
+STEPS: 8
+#########################
+#@@@#@#@....#@..#.#@....#
+#@###@#.#####.#.#.#####.#
+#@@@@@#.#...#.#.#.#.#...#
+#####@#.#.###.###.#.#.###
+#....@#....S#....S#....S#
+#########################
+STEPS: 9
+#########################
+#@@@#@#@....#@..#.#@....#
+#@###@#.#####.#.#.#####.#
+#@@@@@#.#...#.#.#.#.#...#
+#####@#.#.###.###.#.#.###
+#...@@#....S#....S#....S#
+#########################
+STEPS: 10
+#########################
+#@@@#@#@....#@..#.#@....#
+#@###@#.#####.#.#.#####.#
+#@@@@@#.#...#.#.#.#.#...#
+#####@#.#.###.###.#.#.###
+#..@@@#....S#....S#....S#
+#########################
+STEPS: 11
+#########################
+#@@@#@#@....#@..#.#@....#
+#@###@#.#####.#.#.#####.#
+#@@@@@#.#...#.#.#.#.#...#
+#####@#.#.###.###.#.#.###
+#.@@@@#....S#....S#....S#
+#########################
+STEPS: 12
+#########################
+#@@@#@#@....#@..#.#@....#
+#@###@#.#####.#.#.#####.#
+#@@@@@#.#...#.#.#.#.#...#
+#####@#.#.###.###.#.#.###
+#@@@@@#....S#....S#....S#
+#########################
+STARTING NEW BOT
+STEPS: 0
+#########################
+#@@@#@#@....#@..#.#@....#
+#@###@#.#####.#.#.#####.#
+#@@@@@#.#...#.#.#.#.#...#
+#####@#.#.###.###.#.#.###
+#@@@@@#....S#....S#....S#
+#########################
+STEPS: 1
+#########################
+#@@@#@#@@...#@..#.#@....#
+#@###@#.#####.#.#.#####.#
+#@@@@@#.#...#.#.#.#.#...#
+#####@#.#.###.###.#.#.###
+#@@@@@#....S#....S#....S#
+#########################
+STEPS: 1
+#########################
+#@@@#@#@@...#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#.#...#.#.#.#.#...#
+#####@#.#.###.###.#.#.###
+#@@@@@#....S#....S#....S#
+#########################
+STEPS: 2
+#########################
+#@@@#@#@@...#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#.#...#.#.#.#.#...#
+#####@#.#.###.###.#.#.###
+#@@@@@#....S#....S#....S#
+#########################
+STEPS: 2
+#########################
+#@@@#@#@@@..#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#.#...#.#.#.#.#...#
+#####@#.#.###.###.#.#.###
+#@@@@@#....S#....S#....S#
+#########################
+STEPS: 2
+#########################
+#@@@#@#@@@..#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#...#.#.#.#.#...#
+#####@#.#.###.###.#.#.###
+#@@@@@#....S#....S#....S#
+#########################
+STEPS: 3
+#########################
+#@@@#@#@@@@.#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#...#.#.#.#.#...#
+#####@#.#.###.###.#.#.###
+#@@@@@#....S#....S#....S#
+#########################
+STEPS: 3
+#########################
+#@@@#@#@@@@.#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#...#.#.#.#.#...#
+#####@#@#.###.###.#.#.###
+#@@@@@#....S#....S#....S#
+#########################
+STEPS: 4
+#########################
+#@@@#@#@@@@@#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#...#.#.#.#.#...#
+#####@#@#.###.###.#.#.###
+#@@@@@#....S#....S#....S#
+#########################
+STEPS: 4
+#########################
+#@@@#@#@@@@@#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#...#.#.#.#.#...#
+#####@#@#.###.###.#.#.###
+#@@@@@#@...S#....S#....S#
+#########################
+STEPS: 5
+#########################
+#@@@#@#@@@@@#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#...#.#.#.#.#...#
+#####@#@#.###.###.#.#.###
+#@@@@@#@@..S#....S#....S#
+#########################
+STEPS: 6
+#########################
+#@@@#@#@@@@@#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#...#.#.#.#.#...#
+#####@#@#.###.###.#.#.###
+#@@@@@#@@@.S#....S#....S#
+#########################
+STEPS: 7
+#########################
+#@@@#@#@@@@@#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#...#.#.#.#.#...#
+#####@#@#@###.###.#.#.###
+#@@@@@#@@@.S#....S#....S#
+#########################
+STEPS: 7
+#########################
+#@@@#@#@@@@@#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#...#.#.#.#.#...#
+#####@#@#@###.###.#.#.###
+#@@@@@#@@@@S#....S#....S#
+#########################
+STEPS: 8
+#########################
+#@@@#@#@@@@@#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#@..#.#.#.#.#...#
+#####@#@#@###.###.#.#.###
+#@@@@@#@@@@S#....S#....S#
+#########################
+STEPS: 8
+#########################
+#@@@#@#@@@@@#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#@..#.#.#.#.#...#
+#####@#@#@###.###.#.#.###
+#@@@@@#@@@@@#....S#....S#
+#########################
+STEPS: 9
+#########################
+#@@@#@#@@@@@#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#@@.#.#.#.#.#...#
+#####@#@#@###.###.#.#.###
+#@@@@@#@@@@@#....S#....S#
+#########################
+STEPS: 10
+#########################
+#@@@#@#@@@@@#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#@@@#.#.#.#.#...#
+#####@#@#@###.###.#.#.###
+#@@@@@#@@@@@#....S#....S#
+#########################
+STARTING NEW BOT
+STEPS: 0
+#########################
+#@@@#@#@@@@@#@..#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#@@@#.#.#.#.#...#
+#####@#@#@###.###.#.#.###
+#@@@@@#@@@@@#....S#....S#
+#########################
+STEPS: 1
+#########################
+#@@@#@#@@@@@#@@.#.#@....#
+#@###@#@#####.#.#.#####.#
+#@@@@@#@#@@@#.#.#.#.#...#
+#####@#@#@###.###.#.#.###
+#@@@@@#@@@@@#....S#....S#
+#########################
+STEPS: 1
+#########################
+#@@@#@#@@@@@#@@.#.#@....#
+#@###@#@#####@#.#.#####.#
+#@@@@@#@#@@@#.#.#.#.#...#
+#####@#@#@###.###.#.#.###
+#@@@@@#@@@@@#....S#....S#
+#########################
+STEPS: 2
+#########################
+#@@@#@#@@@@@#@@.#.#@....#
+#@###@#@#####@#.#.#####.#
+#@@@@@#@#@@@#.#.#.#.#...#
+#####@#@#@###.###.#.#.###
+#@@@@@#@@@@@#....S#....S#
+#########################
+STEPS: 2
+#########################
+#@@@#@#@@@@@#@@@#.#@....#
+#@###@#@#####@#.#.#####.#
+#@@@@@#@#@@@#.#.#.#.#...#
+#####@#@#@###.###.#.#.###
+#@@@@@#@@@@@#....S#....S#
+#########################
+STEPS: 2
+#########################
+#@@@#@#@@@@@#@@@#.#@....#
+#@###@#@#####@#.#.#####.#
+#@@@@@#@#@@@#@#.#.#.#...#
+#####@#@#@###.###.#.#.###
+#@@@@@#@@@@@#....S#....S#
+#########################
+STEPS: 3
+#########################
+#@@@#@#@@@@@#@@@#.#@....#
+#@###@#@#####@#@#.#####.#
+#@@@@@#@#@@@#@#.#.#.#...#
+#####@#@#@###.###.#.#.###
+#@@@@@#@@@@@#....S#....S#
+#########################
+STEPS: 3
+#########################
+#@@@#@#@@@@@#@@@#.#@....#
+#@###@#@#####@#@#.#####.#
+#@@@@@#@#@@@#@#.#.#.#...#
+#####@#@#@###@###.#.#.###
+#@@@@@#@@@@@#....S#....S#
+#########################
+STEPS: 4
+#########################
+#@@@#@#@@@@@#@@@#.#@....#
+#@###@#@#####@#@#.#####.#
+#@@@@@#@#@@@#@#@#.#.#...#
+#####@#@#@###@###.#.#.###
+#@@@@@#@@@@@#....S#....S#
+#########################
+STEPS: 4
+#########################
+#@@@#@#@@@@@#@@@#.#@....#
+#@###@#@#####@#@#.#####.#
+#@@@@@#@#@@@#@#@#.#.#...#
+#####@#@#@###@###.#.#.###
+#@@@@@#@@@@@#@...S#....S#
+#########################
+STEPS: 5
+#########################
+#@@@#@#@@@@@#@@@#.#@....#
+#@###@#@#####@#@#.#####.#
+#@@@@@#@#@@@#@#@#.#.#...#
+#####@#@#@###@###.#.#.###
+#@@@@@#@@@@@#@@..S#....S#
+#########################
+STEPS: 6
+#########################
+#@@@#@#@@@@@#@@@#.#@....#
+#@###@#@#####@#@#.#####.#
+#@@@@@#@#@@@#@#@#.#.#...#
+#####@#@#@###@###.#.#.###
+#@@@@@#@@@@@#@@@.S#....S#
+#########################
+STEPS: 7
+#########################
+#@@@#@#@@@@@#@@@#.#@....#
+#@###@#@#####@#@#.#####.#
+#@@@@@#@#@@@#@#@#.#.#...#
+#####@#@#@###@###.#.#.###
+#@@@@@#@@@@@#@@@@S#....S#
+#########################
+STEPS: 8
+#########################
+#@@@#@#@@@@@#@@@#.#@....#
+#@###@#@#####@#@#.#####.#
+#@@@@@#@#@@@#@#@#.#.#...#
+#####@#@#@###@###.#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 9
+#########################
+#@@@#@#@@@@@#@@@#.#@....#
+#@###@#@#####@#@#.#####.#
+#@@@@@#@#@@@#@#@#.#.#...#
+#####@#@#@###@###@#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 10
+#########################
+#@@@#@#@@@@@#@@@#.#@....#
+#@###@#@#####@#@#.#####.#
+#@@@@@#@#@@@#@#@#@#.#...#
+#####@#@#@###@###@#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 11
+#########################
+#@@@#@#@@@@@#@@@#.#@....#
+#@###@#@#####@#@#@#####.#
+#@@@@@#@#@@@#@#@#@#.#...#
+#####@#@#@###@###@#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 12
+#########################
+#@@@#@#@@@@@#@@@#@#@....#
+#@###@#@#####@#@#@#####.#
+#@@@@@#@#@@@#@#@#@#.#...#
+#####@#@#@###@###@#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STARTING NEW BOT
+STEPS: 0
+#########################
+#@@@#@#@@@@@#@@@#@#@....#
+#@###@#@#####@#@#@#####.#
+#@@@@@#@#@@@#@#@#@#.#...#
+#####@#@#@###@###@#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 1
+#########################
+#@@@#@#@@@@@#@@@#@#@@...#
+#@###@#@#####@#@#@#####.#
+#@@@@@#@#@@@#@#@#@#.#...#
+#####@#@#@###@###@#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 2
+#########################
+#@@@#@#@@@@@#@@@#@#@@...#
+#@###@#@#####@#@#@#####.#
+#@@@@@#@#@@@#@#@#@#.#...#
+#####@#@#@###@###@#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 2
+#########################
+#@@@#@#@@@@@#@@@#@#@@@..#
+#@###@#@#####@#@#@#####.#
+#@@@@@#@#@@@#@#@#@#.#...#
+#####@#@#@###@###@#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 3
+#########################
+#@@@#@#@@@@@#@@@#@#@@@@.#
+#@###@#@#####@#@#@#####.#
+#@@@@@#@#@@@#@#@#@#.#...#
+#####@#@#@###@###@#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 4
+#########################
+#@@@#@#@@@@@#@@@#@#@@@@@#
+#@###@#@#####@#@#@#####.#
+#@@@@@#@#@@@#@#@#@#.#...#
+#####@#@#@###@###@#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 5
+#########################
+#@@@#@#@@@@@#@@@#@#@@@@@#
+#@###@#@#####@#@#@#####@#
+#@@@@@#@#@@@#@#@#@#.#...#
+#####@#@#@###@###@#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 6
+#########################
+#@@@#@#@@@@@#@@@#@#@@@@@#
+#@###@#@#####@#@#@#####@#
+#@@@@@#@#@@@#@#@#@#.#..@#
+#####@#@#@###@###@#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 7
+#########################
+#@@@#@#@@@@@#@@@#@#@@@@@#
+#@###@#@#####@#@#@#####@#
+#@@@@@#@#@@@#@#@#@#.#.@@#
+#####@#@#@###@###@#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 8
+#########################
+#@@@#@#@@@@@#@@@#@#@@@@@#
+#@###@#@#####@#@#@#####@#
+#@@@@@#@#@@@#@#@#@#.#@@@#
+#####@#@#@###@###@#.#.###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 9
+#########################
+#@@@#@#@@@@@#@@@#@#@@@@@#
+#@###@#@#####@#@#@#####@#
+#@@@@@#@#@@@#@#@#@#.#@@@#
+#####@#@#@###@###@#.#@###
+#@@@@@#@@@@@#@@@@@#....S#
+#########################
+STEPS: 10
+#########################
+#@@@#@#@@@@@#@@@#@#@@@@@#
+#@###@#@#####@#@#@#####@#
+#@@@@@#@#@@@#@#@#@#.#@@@#
+#####@#@#@###@###@#.#@###
+#@@@@@#@@@@@#@@@@@#..@.S#
+#########################
+STEPS: 11
+#########################
+#@@@#@#@@@@@#@@@#@#@@@@@#
+#@###@#@#####@#@#@#####@#
+#@@@@@#@#@@@#@#@#@#.#@@@#
+#####@#@#@###@###@#.#@###
+#@@@@@#@@@@@#@@@@@#.@@.S#
+#########################
+STEPS: 11
+#########################
+#@@@#@#@@@@@#@@@#@#@@@@@#
+#@###@#@#####@#@#@#####@#
+#@@@@@#@#@@@#@#@#@#.#@@@#
+#####@#@#@###@###@#.#@###
+#@@@@@#@@@@@#@@@@@#.@@@S#
+#########################
+STEPS: 12
+#########################
+#@@@#@#@@@@@#@@@#@#@@@@@#
+#@###@#@#####@#@#@#####@#
+#@@@@@#@#@@@#@#@#@#.#@@@#
+#####@#@#@###@###@#.#@###
+#@@@@@#@@@@@#@@@@@#@@@@S#
+#########################
+STEPS: 12
+#########################
+#@@@#@#@@@@@#@@@#@#@@@@@#
+#@###@#@#####@#@#@#####@#
+#@@@@@#@#@@@#@#@#@#.#@@@#
+#####@#@#@###@###@#.#@###
+#@@@@@#@@@@@#@@@@@#@@@@@#
+#########################
+STEPS: 13
+#########################
+#@@@#@#@@@@@#@@@#@#@@@@@#
+#@###@#@#####@#@#@#####@#
+#@@@@@#@#@@@#@#@#@#.#@@@#
+#####@#@#@###@###@#@#@###
+#@@@@@#@@@@@#@@@@@#@@@@@#
+#########################
+STEPS: 14
+#########################
+#@@@#@#@@@@@#@@@#@#@@@@@#
+#@###@#@#####@#@#@#####@#
+#@@@@@#@#@@@#@#@#@#@#@@@#
+#####@#@#@###@###@#@#@###
+#@@@@@#@@@@@#@@@@@#@@@@@#
+#########################
+STARTING NEW BOT
+
+Calculating cost for A!
+Robots: [(1, 1), (1, 9), (1, 17)]
+STEPS: 0
+#########################
+#@..#...#@....#.#@......#
+#.#.#.#.#.#####.#.#.#####
+#.#...#.#.#.....#.#.....#
+#.#######.#.###.#.#####.#
+#...#...#.#...#.#.#...#.#
+#.#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 1
+#########################
+#@@.#...#@....#.#@......#
+#.#.#.#.#.#####.#.#.#####
+#.#...#.#.#.....#.#.....#
+#.#######.#.###.#.#####.#
+#...#...#.#...#.#.#...#.#
+#.#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 1
+#########################
+#@@.#...#@....#.#@......#
+#@#.#.#.#.#####.#.#.#####
+#.#...#.#.#.....#.#.....#
+#.#######.#.###.#.#####.#
+#...#...#.#...#.#.#...#.#
+#.#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 2
+#########################
+#@@.#...#@....#.#@......#
+#@#.#.#.#.#####.#.#.#####
+#.#...#.#.#.....#.#.....#
+#.#######.#.###.#.#####.#
+#...#...#.#...#.#.#...#.#
+#.#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 2
+#########################
+#@@@#...#@....#.#@......#
+#@#.#.#.#.#####.#.#.#####
+#.#...#.#.#.....#.#.....#
+#.#######.#.###.#.#####.#
+#...#...#.#...#.#.#...#.#
+#.#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 2
+#########################
+#@@@#...#@....#.#@......#
+#@#.#.#.#.#####.#.#.#####
+#@#...#.#.#.....#.#.....#
+#.#######.#.###.#.#####.#
+#...#...#.#...#.#.#...#.#
+#.#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 3
+#########################
+#@@@#...#@....#.#@......#
+#@#@#.#.#.#####.#.#.#####
+#@#...#.#.#.....#.#.....#
+#.#######.#.###.#.#####.#
+#...#...#.#...#.#.#...#.#
+#.#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 3
+#########################
+#@@@#...#@....#.#@......#
+#@#@#.#.#.#####.#.#.#####
+#@#...#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#...#...#.#...#.#.#...#.#
+#.#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 4
+#########################
+#@@@#...#@....#.#@......#
+#@#@#.#.#.#####.#.#.#####
+#@#@..#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#...#...#.#...#.#.#...#.#
+#.#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 4
+#########################
+#@@@#...#@....#.#@......#
+#@#@#.#.#.#####.#.#.#####
+#@#@..#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@..#...#.#...#.#.#...#.#
+#.#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 5
+#########################
+#@@@#...#@....#.#@......#
+#@#@#.#.#.#####.#.#.#####
+#@#@@.#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@..#...#.#...#.#.#...#.#
+#.#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 5
+#########################
+#@@@#...#@....#.#@......#
+#@#@#.#.#.#####.#.#.#####
+#@#@@.#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@.#...#.#...#.#.#...#.#
+#.#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 5
+#########################
+#@@@#...#@....#.#@......#
+#@#@#.#.#.#####.#.#.#####
+#@#@@.#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@.#...#.#...#.#.#...#.#
+#@#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 6
+#########################
+#@@@#...#@....#.#@......#
+#@#@#.#.#.#####.#.#.#####
+#@#@@@#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@.#...#.#...#.#.#...#.#
+#@#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 6
+#########################
+#@@@#...#@....#.#@......#
+#@#@#.#.#.#####.#.#.#####
+#@#@@@#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#...#.#...#.#.#...#.#
+#@#.#.###.###.#.#.###.#.#
+#.#....S#.....#S#...#..S#
+#########################
+STEPS: 6
+#########################
+#@@@#...#@....#.#@......#
+#@#@#.#.#.#####.#.#.#####
+#@#@@@#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#...#.#...#.#.#...#.#
+#@#.#.###.###.#.#.###.#.#
+#@#....S#.....#S#...#..S#
+#########################
+STEPS: 7
+#########################
+#@@@#...#@....#.#@......#
+#@#@#@#.#.#####.#.#.#####
+#@#@@@#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#...#.#...#.#.#...#.#
+#@#.#.###.###.#.#.###.#.#
+#@#....S#.....#S#...#..S#
+#########################
+STEPS: 7
+#########################
+#@@@#...#@....#.#@......#
+#@#@#@#.#.#####.#.#.#####
+#@#@@@#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#...#.#...#.#.#...#.#
+#@#@#.###.###.#.#.###.#.#
+#@#....S#.....#S#...#..S#
+#########################
+STEPS: 8
+#########################
+#@@@#@..#@....#.#@......#
+#@#@#@#.#.#####.#.#.#####
+#@#@@@#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#...#.#...#.#.#...#.#
+#@#@#.###.###.#.#.###.#.#
+#@#....S#.....#S#...#..S#
+#########################
+STEPS: 8
+#########################
+#@@@#@..#@....#.#@......#
+#@#@#@#.#.#####.#.#.#####
+#@#@@@#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#...#.#...#.#.#...#.#
+#@#@#.###.###.#.#.###.#.#
+#@#@...S#.....#S#...#..S#
+#########################
+STEPS: 9
+#########################
+#@@@#@@.#@....#.#@......#
+#@#@#@#.#.#####.#.#.#####
+#@#@@@#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#...#.#...#.#.#...#.#
+#@#@#.###.###.#.#.###.#.#
+#@#@...S#.....#S#...#..S#
+#########################
+STEPS: 9
+#########################
+#@@@#@@.#@....#.#@......#
+#@#@#@#.#.#####.#.#.#####
+#@#@@@#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#...#.#...#.#.#...#.#
+#@#@#.###.###.#.#.###.#.#
+#@#@@..S#.....#S#...#..S#
+#########################
+STEPS: 10
+#########################
+#@@@#@@@#@....#.#@......#
+#@#@#@#.#.#####.#.#.#####
+#@#@@@#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#...#.#...#.#.#...#.#
+#@#@#.###.###.#.#.###.#.#
+#@#@@..S#.....#S#...#..S#
+#########################
+STEPS: 10
+#########################
+#@@@#@@@#@....#.#@......#
+#@#@#@#.#.#####.#.#.#####
+#@#@@@#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#...#.#...#.#.#...#.#
+#@#@#.###.###.#.#.###.#.#
+#@#@@@.S#.....#S#...#..S#
+#########################
+STEPS: 11
+#########################
+#@@@#@@@#@....#.#@......#
+#@#@#@#@#.#####.#.#.#####
+#@#@@@#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#...#.#...#.#.#...#.#
+#@#@#.###.###.#.#.###.#.#
+#@#@@@.S#.....#S#...#..S#
+#########################
+STEPS: 11
+#########################
+#@@@#@@@#@....#.#@......#
+#@#@#@#@#.#####.#.#.#####
+#@#@@@#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#...#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@.S#.....#S#...#..S#
+#########################
+STEPS: 11
+#########################
+#@@@#@@@#@....#.#@......#
+#@#@#@#@#.#####.#.#.#####
+#@#@@@#.#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#...#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@S#.....#S#...#..S#
+#########################
+STEPS: 12
+#########################
+#@@@#@@@#@....#.#@......#
+#@#@#@#@#.#####.#.#.#####
+#@#@@@#@#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#...#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@S#.....#S#...#..S#
+#########################
+STEPS: 12
+#########################
+#@@@#@@@#@....#.#@......#
+#@#@#@#@#.#####.#.#.#####
+#@#@@@#@#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#@..#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@S#.....#S#...#..S#
+#########################
+STEPS: 12
+#########################
+#@@@#@@@#@....#.#@......#
+#@#@#@#@#.#####.#.#.#####
+#@#@@@#@#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#@..#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@@#.....#S#...#..S#
+#########################
+STEPS: 13
+#########################
+#@@@#@@@#@....#.#@......#
+#@#@#@#@#.#####.#.#.#####
+#@#@@@#@#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#@@.#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@@#.....#S#...#..S#
+#########################
+STEPS: 14
+#########################
+#@@@#@@@#@....#.#@......#
+#@#@#@#@#.#####.#.#.#####
+#@#@@@#@#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#@@@#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@@#.....#S#...#..S#
+#########################
+STARTING NEW BOT
+STEPS: 0
+#########################
+#@@@#@@@#@....#.#@......#
+#@#@#@#@#.#####.#.#.#####
+#@#@@@#@#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#@@@#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@@#.....#S#...#..S#
+#########################
+STEPS: 1
+#########################
+#@@@#@@@#@@...#.#@......#
+#@#@#@#@#.#####.#.#.#####
+#@#@@@#@#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#@@@#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@@#.....#S#...#..S#
+#########################
+STEPS: 1
+#########################
+#@@@#@@@#@@...#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#@@@#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@@#.....#S#...#..S#
+#########################
+STEPS: 2
+#########################
+#@@@#@@@#@@...#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#@@@#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@@#.....#S#...#..S#
+#########################
+STEPS: 2
+#########################
+#@@@#@@@#@@@..#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#.#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#@@@#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@@#.....#S#...#..S#
+#########################
+STEPS: 2
+#########################
+#@@@#@@@#@@@..#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#@@@#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@@#.....#S#...#..S#
+#########################
+STEPS: 3
+#########################
+#@@@#@@@#@@@@.#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######.#.###.#.#####.#
+#@@@#@@@#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@@#.....#S#...#..S#
+#########################
+STEPS: 3
+#########################
+#@@@#@@@#@@@@.#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######@#.###.#.#####.#
+#@@@#@@@#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@@#.....#S#...#..S#
+#########################
+STEPS: 4
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######@#.###.#.#####.#
+#@@@#@@@#.#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@@#.....#S#...#..S#
+#########################
+STEPS: 4
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######@#.###.#.#####.#
+#@@@#@@@#@#...#.#.#...#.#
+#@#@#@###.###.#.#.###.#.#
+#@#@@@@@#.....#S#...#..S#
+#########################
+STEPS: 5
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######@#.###.#.#####.#
+#@@@#@@@#@#...#.#.#...#.#
+#@#@#@###@###.#.#.###.#.#
+#@#@@@@@#.....#S#...#..S#
+#########################
+STEPS: 6
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######@#.###.#.#####.#
+#@@@#@@@#@#...#.#.#...#.#
+#@#@#@###@###.#.#.###.#.#
+#@#@@@@@#@....#S#...#..S#
+#########################
+STEPS: 7
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######@#.###.#.#####.#
+#@@@#@@@#@#...#.#.#...#.#
+#@#@#@###@###.#.#.###.#.#
+#@#@@@@@#@@...#S#...#..S#
+#########################
+STEPS: 8
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######@#.###.#.#####.#
+#@@@#@@@#@#...#.#.#...#.#
+#@#@#@###@###.#.#.###.#.#
+#@#@@@@@#@@@..#S#...#..S#
+#########################
+STEPS: 9
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######@#.###.#.#####.#
+#@@@#@@@#@#...#.#.#...#.#
+#@#@#@###@###.#.#.###.#.#
+#@#@@@@@#@@@@.#S#...#..S#
+#########################
+STEPS: 10
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######@#.###.#.#####.#
+#@@@#@@@#@#...#.#.#...#.#
+#@#@#@###@###.#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 11
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######@#.###.#.#####.#
+#@@@#@@@#@#...#.#.#...#.#
+#@#@#@###@###@#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 12
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######@#.###.#.#####.#
+#@@@#@@@#@#..@#.#.#...#.#
+#@#@#@###@###@#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 13
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######@#.###.#.#####.#
+#@@@#@@@#@#.@@#.#.#...#.#
+#@#@#@###@###@#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 14
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######@#.###.#.#####.#
+#@@@#@@@#@#@@@#.#.#...#.#
+#@#@#@###@###@#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 15
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#.....#.#.....#
+#@#######@#@###.#.#####.#
+#@@@#@@@#@#@@@#.#.#...#.#
+#@#@#@###@###@#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 16
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#@....#.#.....#
+#@#######@#@###.#.#####.#
+#@@@#@@@#@#@@@#.#.#...#.#
+#@#@#@###@###@#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 17
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#@@...#.#.....#
+#@#######@#@###.#.#####.#
+#@@@#@@@#@#@@@#.#.#...#.#
+#@#@#@###@###@#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 18
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#@@@..#.#.....#
+#@#######@#@###.#.#####.#
+#@@@#@@@#@#@@@#.#.#...#.#
+#@#@#@###@###@#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 19
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#@@@@.#.#.....#
+#@#######@#@###.#.#####.#
+#@@@#@@@#@#@@@#.#.#...#.#
+#@#@#@###@###@#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 20
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####.#.#.#####
+#@#@@@#@#@#@@@@@#.#.....#
+#@#######@#@###.#.#####.#
+#@@@#@@@#@#@@@#.#.#...#.#
+#@#@#@###@###@#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 21
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####@#.#.#####
+#@#@@@#@#@#@@@@@#.#.....#
+#@#######@#@###.#.#####.#
+#@@@#@@@#@#@@@#.#.#...#.#
+#@#@#@###@###@#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 21
+#########################
+#@@@#@@@#@@@@@#.#@......#
+#@#@#@#@#@#####@#.#.#####
+#@#@@@#@#@#@@@@@#.#.....#
+#@#######@#@###@#.#####.#
+#@@@#@@@#@#@@@#.#.#...#.#
+#@#@#@###@###@#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 22
+#########################
+#@@@#@@@#@@@@@#@#@......#
+#@#@#@#@#@#####@#.#.#####
+#@#@@@#@#@#@@@@@#.#.....#
+#@#######@#@###@#.#####.#
+#@@@#@@@#@#@@@#.#.#...#.#
+#@#@#@###@###@#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 22
+#########################
+#@@@#@@@#@@@@@#@#@......#
+#@#@#@#@#@#####@#.#.#####
+#@#@@@#@#@#@@@@@#.#.....#
+#@#######@#@###@#.#####.#
+#@@@#@@@#@#@@@#@#.#...#.#
+#@#@#@###@###@#.#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 23
+#########################
+#@@@#@@@#@@@@@#@#@......#
+#@#@#@#@#@#####@#.#.#####
+#@#@@@#@#@#@@@@@#.#.....#
+#@#######@#@###@#.#####.#
+#@@@#@@@#@#@@@#@#.#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#S#...#..S#
+#########################
+STEPS: 24
+#########################
+#@@@#@@@#@@@@@#@#@......#
+#@#@#@#@#@#####@#.#.#####
+#@#@@@#@#@#@@@@@#.#.....#
+#@#######@#@###@#.#####.#
+#@@@#@@@#@#@@@#@#.#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STARTING NEW BOT
+STEPS: 0
+#########################
+#@@@#@@@#@@@@@#@#@......#
+#@#@#@#@#@#####@#.#.#####
+#@#@@@#@#@#@@@@@#.#.....#
+#@#######@#@###@#.#####.#
+#@@@#@@@#@#@@@#@#.#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 1
+#########################
+#@@@#@@@#@@@@@#@#@@.....#
+#@#@#@#@#@#####@#.#.#####
+#@#@@@#@#@#@@@@@#.#.....#
+#@#######@#@###@#.#####.#
+#@@@#@@@#@#@@@#@#.#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 1
+#########################
+#@@@#@@@#@@@@@#@#@@.....#
+#@#@#@#@#@#####@#@#.#####
+#@#@@@#@#@#@@@@@#.#.....#
+#@#######@#@###@#.#####.#
+#@@@#@@@#@#@@@#@#.#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 2
+#########################
+#@@@#@@@#@@@@@#@#@@.....#
+#@#@#@#@#@#####@#@#.#####
+#@#@@@#@#@#@@@@@#.#.....#
+#@#######@#@###@#.#####.#
+#@@@#@@@#@#@@@#@#.#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 2
+#########################
+#@@@#@@@#@@@@@#@#@@@....#
+#@#@#@#@#@#####@#@#.#####
+#@#@@@#@#@#@@@@@#.#.....#
+#@#######@#@###@#.#####.#
+#@@@#@@@#@#@@@#@#.#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 2
+#########################
+#@@@#@@@#@@@@@#@#@@@....#
+#@#@#@#@#@#####@#@#.#####
+#@#@@@#@#@#@@@@@#@#.....#
+#@#######@#@###@#.#####.#
+#@@@#@@@#@#@@@#@#.#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 3
+#########################
+#@@@#@@@#@@@@@#@#@@@@...#
+#@#@#@#@#@#####@#@#.#####
+#@#@@@#@#@#@@@@@#@#.....#
+#@#######@#@###@#.#####.#
+#@@@#@@@#@#@@@#@#.#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 3
+#########################
+#@@@#@@@#@@@@@#@#@@@@...#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#.....#
+#@#######@#@###@#.#####.#
+#@@@#@@@#@#@@@#@#.#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 3
+#########################
+#@@@#@@@#@@@@@#@#@@@@...#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#.....#
+#@#######@#@###@#@#####.#
+#@@@#@@@#@#@@@#@#.#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 4
+#########################
+#@@@#@@@#@@@@@#@#@@@@@..#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#.....#
+#@#######@#@###@#@#####.#
+#@@@#@@@#@#@@@#@#.#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 4
+#########################
+#@@@#@@@#@@@@@#@#@@@@@..#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@....#
+#@#######@#@###@#@#####.#
+#@@@#@@@#@#@@@#@#.#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 4
+#########################
+#@@@#@@@#@@@@@#@#@@@@@..#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@....#
+#@#######@#@###@#@#####.#
+#@@@#@@@#@#@@@#@#@#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 5
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@.#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@....#
+#@#######@#@###@#@#####.#
+#@@@#@@@#@#@@@#@#@#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 5
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@.#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@...#
+#@#######@#@###@#@#####.#
+#@@@#@@@#@#@@@#@#@#...#.#
+#@#@#@###@###@#@#.###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 5
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@.#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@...#
+#@#######@#@###@#@#####.#
+#@@@#@@@#@#@@@#@#@#...#.#
+#@#@#@###@###@#@#@###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 6
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@...#
+#@#######@#@###@#@#####.#
+#@@@#@@@#@#@@@#@#@#...#.#
+#@#@#@###@###@#@#@###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 6
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@..#
+#@#######@#@###@#@#####.#
+#@@@#@@@#@#@@@#@#@#...#.#
+#@#@#@###@###@#@#@###.#.#
+#@#@@@@@#@@@@@#@#...#..S#
+#########################
+STEPS: 6
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@..#
+#@#######@#@###@#@#####.#
+#@@@#@@@#@#@@@#@#@#...#.#
+#@#@#@###@###@#@#@###.#.#
+#@#@@@@@#@@@@@#@#@..#..S#
+#########################
+STEPS: 7
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@@.#
+#@#######@#@###@#@#####.#
+#@@@#@@@#@#@@@#@#@#...#.#
+#@#@#@###@###@#@#@###.#.#
+#@#@@@@@#@@@@@#@#@..#..S#
+#########################
+STEPS: 7
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@@.#
+#@#######@#@###@#@#####.#
+#@@@#@@@#@#@@@#@#@#...#.#
+#@#@#@###@###@#@#@###.#.#
+#@#@@@@@#@@@@@#@#@@.#..S#
+#########################
+STEPS: 8
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@@@#
+#@#######@#@###@#@#####.#
+#@@@#@@@#@#@@@#@#@#...#.#
+#@#@#@###@###@#@#@###.#.#
+#@#@@@@@#@@@@@#@#@@.#..S#
+#########################
+STEPS: 8
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@@@#
+#@#######@#@###@#@#####.#
+#@@@#@@@#@#@@@#@#@#...#.#
+#@#@#@###@###@#@#@###.#.#
+#@#@@@@@#@@@@@#@#@@@#..S#
+#########################
+STEPS: 9
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@@@#
+#@#######@#@###@#@#####@#
+#@@@#@@@#@#@@@#@#@#...#.#
+#@#@#@###@###@#@#@###.#.#
+#@#@@@@@#@@@@@#@#@@@#..S#
+#########################
+STEPS: 10
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@@@#
+#@#######@#@###@#@#####@#
+#@@@#@@@#@#@@@#@#@#...#@#
+#@#@#@###@###@#@#@###.#.#
+#@#@@@@@#@@@@@#@#@@@#..S#
+#########################
+STEPS: 11
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@@@#
+#@#######@#@###@#@#####@#
+#@@@#@@@#@#@@@#@#@#...#@#
+#@#@#@###@###@#@#@###.#@#
+#@#@@@@@#@@@@@#@#@@@#..S#
+#########################
+STEPS: 12
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@@@#
+#@#######@#@###@#@#####@#
+#@@@#@@@#@#@@@#@#@#...#@#
+#@#@#@###@###@#@#@###.#@#
+#@#@@@@@#@@@@@#@#@@@#..@#
+#########################
+STEPS: 13
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@@@#
+#@#######@#@###@#@#####@#
+#@@@#@@@#@#@@@#@#@#...#@#
+#@#@#@###@###@#@#@###.#@#
+#@#@@@@@#@@@@@#@#@@@#.@@#
+#########################
+STEPS: 14
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@@@#
+#@#######@#@###@#@#####@#
+#@@@#@@@#@#@@@#@#@#...#@#
+#@#@#@###@###@#@#@###.#@#
+#@#@@@@@#@@@@@#@#@@@#@@@#
+#########################
+STEPS: 15
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@@@#
+#@#######@#@###@#@#####@#
+#@@@#@@@#@#@@@#@#@#...#@#
+#@#@#@###@###@#@#@###@#@#
+#@#@@@@@#@@@@@#@#@@@#@@@#
+#########################
+STEPS: 16
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@@@#
+#@#######@#@###@#@#####@#
+#@@@#@@@#@#@@@#@#@#..@#@#
+#@#@#@###@###@#@#@###@#@#
+#@#@@@@@#@@@@@#@#@@@#@@@#
+#########################
+STEPS: 17
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@@@#
+#@#######@#@###@#@#####@#
+#@@@#@@@#@#@@@#@#@#.@@#@#
+#@#@#@###@###@#@#@###@#@#
+#@#@@@@@#@@@@@#@#@@@#@@@#
+#########################
+STEPS: 18
+#########################
+#@@@#@@@#@@@@@#@#@@@@@@@#
+#@#@#@#@#@#####@#@#@#####
+#@#@@@#@#@#@@@@@#@#@@@@@#
+#@#######@#@###@#@#####@#
+#@@@#@@@#@#@@@#@#@#@@@#@#
+#@#@#@###@###@#@#@###@#@#
+#@#@@@@@#@@@@@#@#@@@#@@@#
+#########################
+STARTING NEW BOT
+
+[[11, 9, 13], [13, 11, 13, 15], [15, 25, 19]]
