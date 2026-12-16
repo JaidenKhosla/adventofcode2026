@@ -1,6 +1,7 @@
 use std::{collections::{BTreeMap, HashMap, HashSet, LinkedList}, fs::File, io::Read};
 
 const DESIRED_KEY: u32 = 2026;
+const KNOWN_POSITIONS: [(u32, usize, usize); 3] = [(1, 47, 30), (2, 29, 59), (3, 56, 35)];
 
 pub fn day_6()
 {
@@ -35,16 +36,11 @@ pub fn day_6()
         }
     }
 
-    let mut known_positions = HashMap::new();
-
-    known_positions.insert(1, (47, 30));
-    known_positions.insert(2, (29, 59));
-    known_positions.insert(3, (56, 35));
 
     let vertices = adj_map.keys().map(|x| *x).collect::<HashSet<u32>>();
     
 
-    let res = solve(&mut adj_map, &vertices, &known_positions);
+    let res = solve(&mut adj_map, &vertices);
     println!("RES: {res}");
 }
 
@@ -104,7 +100,7 @@ fn bfs(adj_map: &HashMap<u32, HashSet<u32>>, starting_node: u32) -> HashMap<u32,
     distance_map
 }
 
-pub fn solve(adj_map: &mut HashMap<u32, HashSet<u32>>, available_vertices: &HashSet<u32>, known_positions: &HashMap<u32, (u32, u32)>) -> u32
+pub fn solve(adj_map: &mut HashMap<u32, HashSet<u32>>, available_vertices: &HashSet<u32>) -> u32
 {
 
     let mut corners = available_vertices.iter().filter(|key| adj_map.get(key).unwrap().len() == 2).map(|a| *a).collect::<Vec<u32>>();
@@ -202,110 +198,24 @@ pub fn solve(adj_map: &mut HashMap<u32, HashSet<u32>>, available_vertices: &Hash
     println!("Corner Distance: {corner_distance}");
     println!("{}", to_string(&positions, corner_distance as usize));
 
+    let distance_to = |a, b| {
+        let a_coords = positions.get(&a).unwrap();
+        let b_coords = positions.get(&b).unwrap();
 
-    // println!("Unrotated position: {:?}", positions);
-
-    // let position_keys = positions.keys().map(|a| *a).collect::<Vec<u32>>();
-
-    // let center_position = *positions.get(&center_node).unwrap();
-    // for known_0 in 1..size
-    // {
-    //     for known_1 in known_0+1..size
-    //     {
-    //         let pos_0 = *known_positions.get(&known_0).unwrap();
-    //         let pos_1 = *known_positions.get(&known_1).unwrap();
-
-    //         let mut rel_pos_0 = *positions.get(&known_0).unwrap();
-    //         let mut rel_pos_1 = *positions.get(&known_1).unwrap();
-
-    //         //ROTATED_POS {4: (2, 2), 1: (1, 2), 2: (2, 0), 3: (2, 2), 8: (0, 1), 5: (1, 0), 7: (2, 0), 6: (1, 1), 9: (2, 1)}
-    //         while pos_0.0.cmp(&pos_1.0) != rel_pos_0.0.cmp(&rel_pos_1.0) || pos_0.1.cmp(&pos_1.1) != rel_pos_0.1.cmp(&rel_pos_1.1)
-    //         {   
-    //             for key in &position_keys
-    //             {
-    //                 let position: (u32, u32) = *positions.get(&key).unwrap();
-    //                 positions.insert(*key, (center_position.0 + center_position.1 - position.1, position.0 + center_position.1 - center_position.0));
-
-
-    //             }
-
-    //             println!("ROTATED_POS {:?}", positions);
-
-    //             rel_pos_0 = *positions.get(&known_0).unwrap();
-    //             rel_pos_1 = *positions.get(&known_1).unwrap();
-    //         }
-            
-    //     }
-    // }
-
-    // println!("{:?}", positions);
-
-    // let actual_root_pos =  *known_positions.get(&1).unwrap();
-    // let rel_position = *positions.get(&DESIRED_KEY).unwrap();
-    // let rel_root_position = *positions.get(&1).unwrap();
-
-    // let final_pos = (actual_root_pos.0 + rel_position.0 - rel_root_position.0, 
-    //     actual_root_pos.1 + rel_position.1 - rel_root_position.1);
-
-    // println!("{:?}", final_pos);
-    0u32
-
-    // let mut next = HashSet::<u32>::new();
-
-    // let mut queue = LinkedList::<u32>::new();
+        return (u32::pow(a_coords.0.max(b_coords.0) - a_coords.0.min(b_coords.0), 2) + u32::pow(a_coords.1.max(b_coords.1) - a_coords.1.min(b_coords.1), 2))
+    };
     
-    // for corner in corners
-    // {
-    //     queue.push_back(corner);
-    // }
+    type info = (u32, i32, i32, i32);
 
-    // while !queue.is_empty()
-    // {
-    //     let vertice = queue.pop_front().unwrap();
+    let triltration_vars = KNOWN_POSITIONS.map(|(ID, x, y)| (ID.clone(), x as i32, y as i32, distance_to(ID, DESIRED_KEY) as i32)).into_iter().collect::<Vec<info>>();  
 
-    //     if adj_map.get(&vertice).unwrap().len() == 4
-    //     {
-    //         next.insert(vertice);
-    //     }
-    //     else {
+    let coefficients = |a: &info, b: &info| [2*(b.1 - a.1), 2*(b.2 - a.2), a.3 - b.3 + b.1*b.1 - a.1*a.1 + b.2*b.2 - a.2*a.2];
 
-    //         visited.insert(vertice, true);
+    let eq_0 = coefficients(&triltration_vars[1], &triltration_vars[0]);
+    let eq_1 = coefficients(&triltration_vars[2], &triltration_vars[1]);
 
-            
-    //         for neighbor in adj_map.get(&vertice).unwrap()
-    //         {
-    //             if *visited.get(neighbor).unwrap_or(&false)
-    //             {   
-    //                 continue;
-    //             }
+    println!("MATRIX: {:?} {:?}", eq_0, eq_1);
 
-    //             queue.push_back(*neighbor);
-    //         }
-    //     }
-    // }
 
-    // for quad in &next
-    // {
-    //     let set = adj_map.get_mut(&quad).unwrap();
-
-    //     let values = set.iter().map(|x|*x).collect::<Vec<u32>>();
-
-    //     for value in &values
-    //     {
-    //         if *visited.get(value).unwrap_or(&false)
-    //         {
-    //             let _ = set.remove(value);
-    //         }
-    //     }
-
-    // }
-
-    // // println!("NEXT: {:?}\n", next);
-
-    // if next.len() == 1
-    // {
-    //     return *next.iter().nth(0).unwrap();
-    // }
-
-    // return solve(adj_map, &next, visited);
+    0u32  
 }
