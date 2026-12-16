@@ -48,6 +48,19 @@ pub fn day_6()
     println!("RES: {res}");
 }
 
+fn to_string(positions: &HashMap<u32, (u32, u32)>, corner_distance: usize) -> String
+{
+    let mut grid = (0..=corner_distance).map(|_| (0..=corner_distance as u32).collect::<Vec<u32>>()).collect::<Vec<Vec<u32>>>();
+
+    for (key, (x, y)) in positions
+    {
+        grid[*y as usize][*x as usize] = *key;
+    }
+
+    let vert_delim = format!("\n{}\n", (0..=corner_distance).map(|_| " |  ").into_iter().collect::<Vec<&str>>().join(" "));
+
+    grid.into_iter().map(|r| r.into_iter().map(|x| format!("{:0>4}", x)).collect::<Vec<String>>().join("-")).collect::<Vec<String>>().join(&vert_delim)
+}
 
 fn bfs(adj_map: &HashMap<u32, HashSet<u32>>, starting_node: u32) -> HashMap<u32, u32>
 {
@@ -186,54 +199,55 @@ pub fn solve(adj_map: &mut HashMap<u32, HashSet<u32>>, available_vertices: &Hash
 
         y += 1;
     }
+    println!("Corner Distance: {corner_distance}");
+    println!("{}", to_string(&positions, corner_distance as usize));
 
-    let size = known_positions.len() as u32;
 
     // println!("Unrotated position: {:?}", positions);
 
-    let position_keys = positions.keys().map(|a| *a).collect::<Vec<u32>>();
+    // let position_keys = positions.keys().map(|a| *a).collect::<Vec<u32>>();
 
-    let center_position = *positions.get(&center_node).unwrap();
-    for known_0 in 1..size
-    {
-        for known_1 in known_0+1..size
-        {
-            let pos_0 = *known_positions.get(&known_0).unwrap();
-            let pos_1 = *known_positions.get(&known_1).unwrap();
+    // let center_position = *positions.get(&center_node).unwrap();
+    // for known_0 in 1..size
+    // {
+    //     for known_1 in known_0+1..size
+    //     {
+    //         let pos_0 = *known_positions.get(&known_0).unwrap();
+    //         let pos_1 = *known_positions.get(&known_1).unwrap();
 
-            let mut rel_pos_0 = *positions.get(&known_0).unwrap();
-            let mut rel_pos_1 = *positions.get(&known_1).unwrap();
+    //         let mut rel_pos_0 = *positions.get(&known_0).unwrap();
+    //         let mut rel_pos_1 = *positions.get(&known_1).unwrap();
 
-            //ROTATED_POS {4: (2, 2), 1: (1, 2), 2: (2, 0), 3: (2, 2), 8: (0, 1), 5: (1, 0), 7: (2, 0), 6: (1, 1), 9: (2, 1)}
-            while pos_0.0.cmp(&pos_1.0) != rel_pos_0.0.cmp(&rel_pos_1.0) || pos_0.1.cmp(&pos_1.1) != rel_pos_0.1.cmp(&rel_pos_1.1)
-            {   
-                for key in &position_keys
-                {
-                    let position: (u32, u32) = *positions.get(&key).unwrap();
-                    positions.insert(*key, (center_position.0 + center_position.1 - position.1, position.0 + center_position.1 - center_position.0));
+    //         //ROTATED_POS {4: (2, 2), 1: (1, 2), 2: (2, 0), 3: (2, 2), 8: (0, 1), 5: (1, 0), 7: (2, 0), 6: (1, 1), 9: (2, 1)}
+    //         while pos_0.0.cmp(&pos_1.0) != rel_pos_0.0.cmp(&rel_pos_1.0) || pos_0.1.cmp(&pos_1.1) != rel_pos_0.1.cmp(&rel_pos_1.1)
+    //         {   
+    //             for key in &position_keys
+    //             {
+    //                 let position: (u32, u32) = *positions.get(&key).unwrap();
+    //                 positions.insert(*key, (center_position.0 + center_position.1 - position.1, position.0 + center_position.1 - center_position.0));
 
 
-                }
+    //             }
 
-                println!("ROTATED_POS {:?}", positions);
+    //             println!("ROTATED_POS {:?}", positions);
 
-                rel_pos_0 = *positions.get(&known_0).unwrap();
-                rel_pos_1 = *positions.get(&known_1).unwrap();
-            }
+    //             rel_pos_0 = *positions.get(&known_0).unwrap();
+    //             rel_pos_1 = *positions.get(&known_1).unwrap();
+    //         }
             
-        }
-    }
+    //     }
+    // }
 
-    println!("{:?}", positions);
+    // println!("{:?}", positions);
 
-    let actual_root_pos =  *known_positions.get(&1).unwrap();
-    let rel_position = *positions.get(&DESIRED_KEY).unwrap();
-    let rel_root_position = *positions.get(&1).unwrap();
+    // let actual_root_pos =  *known_positions.get(&1).unwrap();
+    // let rel_position = *positions.get(&DESIRED_KEY).unwrap();
+    // let rel_root_position = *positions.get(&1).unwrap();
 
-    let final_pos = (actual_root_pos.0 + rel_position.0 - rel_root_position.0, 
-        actual_root_pos.1 + rel_position.1 - rel_root_position.1);
+    // let final_pos = (actual_root_pos.0 + rel_position.0 - rel_root_position.0, 
+    //     actual_root_pos.1 + rel_position.1 - rel_root_position.1);
 
-    println!("{:?}", final_pos);
+    // println!("{:?}", final_pos);
     0u32
 
     // let mut next = HashSet::<u32>::new();
