@@ -59,7 +59,7 @@ fn to_string(positions: &HashMap<u32, (u32, u32)>, corner_distance: usize) -> St
 
     let vert_delim = format!("\n{}\n", (0..=corner_distance).map(|_| " |  ").into_iter().collect::<Vec<&str>>().join(" "));
 
-    grid.into_iter().map(|r| r.into_iter().map(|x| format!("{:0>4}", x)).collect::<Vec<String>>().join("-")).collect::<Vec<String>>().join(&vert_delim)
+    grid.into_iter().rev().map(|r| r.into_iter().map(|x| format!("{:0>4}", x)).collect::<Vec<String>>().join("-")).collect::<Vec<String>>().join(&vert_delim)
 }
 
 fn bfs(adj_map: &HashMap<u32, HashSet<u32>>, starting_node: u32) -> HashMap<u32, u32>
